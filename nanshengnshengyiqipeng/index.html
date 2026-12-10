@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男生女生一起砰砰砰_青春潮流互动社区_城市派对音乐游戏</title>
+<meta name="description" content="男生女生一起砰砰砰，是面向城市年轻人的青春潮流互动社区，汇聚派对、音乐、运动与创意游戏，让男生女生在砰砰砰的节奏里认识彼此，玩出热爱。">
+<meta name="keywords" content="男生女生一起砰砰砰,青春潮流社区,城市派对,音乐游戏">
+<meta name="theme-color" content="#ff4d6d">
+<link rel="canonical" href="https://www.pengpengpeng.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "男生女生一起砰砰砰",
+  "url": "https://www.pengpengpeng.example/",
+  "description": "面向城市年轻人的青春潮流互动社区，打造男生女生一起砰砰砰的派对、音乐、运动与创意游戏体验。",
+  "foundingDate": "2019-05-20",
+  "areaServed": "中国",
+  "sameAs": ["https://weibo.com/", "https://www.douyin.com/"]
+}
+</script>
+<style>
+:root{
+  --brand:#ff4d6d;
+  --brand-dark:#c9184a;
+  --brand-soft:#ffe3e9;
+  --accent:#4361ee;
+  --accent-soft:#e6ecff;
+  --ink:#1d1b26;
+  --ink-2:#4a4658;
+  --ink-3:#7b768c;
+  --bg:#f7f7fb;
+  --card:#ffffff;
+  --line:#e8e6f0;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(29,27,38,.08);
+  --shadow-hover:0 18px 42px rgba(255,77,109,.20);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(48px,7vw,92px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,4vw,44px)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;
+  color:var(--brand-dark);background:var(--brand-soft);padding:6px 14px;border-radius:999px;
+  margin-bottom:14px;
+}
+h1,h2,h3,h4{line-height:1.3;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(1.55rem,3.2vw,2.3rem)}
+h3{font-size:clamp(1.1rem,2vw,1.35rem)}
+p{color:var(--ink-2)}
+.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2)}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;justify-content:center;
+  padding:13px 26px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:.25s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(255,77,109,.32)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:transparent;color:var(--brand-dark);border-color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(247,247,251,.88);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.12rem;letter-spacing:-.02em;color:var(--ink)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#ff8fa3);color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(255,77,109,.35);
+}
+.logo span b{color:var(--brand-dark)}
+.nav-links{display:flex;align-items:center;gap:6px}
+.nav-links a{
+  padding:8px 13px;border-radius:999px;font-size:.92rem;font-weight:600;color:var(--ink-2);
+  transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.menu-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);cursor:pointer;font-size:1.2rem;color:var(--ink);
+}
+@media (max-width:900px){
+  .menu-toggle{display:grid;place-items:center}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);padding:10px 4vw 18px;gap:2px;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 16px;border-radius:12px}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(67,97,238,.16),transparent 60%),
+    radial-gradient(760px 400px at 5% 0%,rgba(255,77,109,.20),transparent 62%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:clamp(38px,6vw,78px) 0 clamp(46px,7vw,86px);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,56px);align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3.15rem);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--brand-dark);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:4px;height:10px;border-radius:6px;
+  background:rgba(255,77,109,.22);z-index:-1;
+}
+.hero .lead{max-width:34em;margin-bottom:26px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,34px)}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.75rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-3);font-weight:600}
+.hero-visual{position:relative}
+.hero-visual img{
+  width:100%;border-radius:26px;box-shadow:var(--shadow);
+  aspect-ratio:4/3.2;object-fit:cover;
+}
+.float-card{
+  position:absolute;left:-6%;bottom:8%;background:var(--card);border-radius:16px;
+  padding:12px 16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;
+  font-size:.85rem;font-weight:700;color:var(--ink);
+}
+.float-card .dot{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
+@media (max-width:520px){.float-card{left:2%;bottom:4%;font-size:.78rem;padding:10px 12px}}
+
+/* ---------- Marquee strip ---------- */
+.strip{background:linear-gradient(90deg,var(--brand-dark),var(--brand));color:#fff;padding:14px 0;overflow:hidden}
+.strip-track{display:flex;gap:44px;white-space:nowrap;animation:slide 28s linear infinite;font-weight:700;font-size:.9rem}
+.strip-track span{opacity:.92}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.strip-track{animation:none}}
+
+/* ---------- Cards / Grid ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,26px)}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px)}
+@media (max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:860px){.grid-3{grid-template-columns:1fr 1fr}}
+@media (max-width:680px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;transition:transform .28s ease,box-shadow .28s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-tag{
+  align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:.08em;
+  color:var(--brand-dark);background:var(--brand-soft);padding:4px 10px;border-radius:999px;
+}
+.card h3{font-size:1.1rem}
+.card p{font-size:.92rem;color:var(--ink-2)}
+.card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-3);font-weight:600}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--bg);
+  border-radius:999px;padding:6px 12px;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.active .heart{transform:scale(1.15)}
+.heart{transition:transform .2s;display:inline-block}
+
+/* ---------- Filter bar ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 18px;
+  font-size:.87rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(255,77,109,.3)}
+.empty-hint{display:none;padding:22px;border-radius:14px;background:var(--accent-soft);color:#26356e;font-weight:600;font-size:.92rem}
+.empty-hint.show{display:block}
+
+/* ---------- Split feature ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,54px);align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.split-media img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{display:grid;gap:14px;margin-top:22px}
+.checklist li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.checklist .tick{
+  flex:none;width:26px;height:26px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:900;font-size:.8rem;margin-top:2px;
+}
+
+/* ---------- Schedule ---------- */
+.schedule{display:grid;gap:14px}
+.sch-item{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;
+  display:grid;grid-template-columns:110px 1fr auto;gap:18px;align-items:center;transition:.24s;
+}
+.sch-item:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.sch-time{font-weight:900;color:var(--brand-dark);font-size:.95rem}
+.sch-item h4{font-size:1rem;margin-bottom:2px}
+.sch-item p{font-size:.86rem;color:var(--ink-3)}
+.sch-badge{font-size:.75rem;font-weight:800;padding:5px 12px;border-radius:999px;background:var(--accent-soft);color:#26356e;white-space:nowrap}
+@media (max-width:680px){
+  .sch-item{grid-template-columns:1fr;gap:6px}
+  .sch-badge{justify-self:start}
+}
+
+/* ---------- Star / people ---------- */
+.person{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.28s}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.person img{aspect-ratio:1/1;object-fit:cover}
+.person-info{padding:18px 20px 22px}
+.person-info h4{font-size:1rem;margin-bottom:4px}
+.person-info span{font-size:.82rem;color:var(--brand-dark);font-weight:700}
+.person-info p{font-size:.86rem;margin-top:8px;color:var(--ink-3)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:12px;max-width:880px;margin-inline:auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:18px 22px;cursor:pointer;
+  display:flex;justify-content:space-between;gap:16px;align-items:center;
+  font-size:.98rem;font-weight:800;color:var(--ink);font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .plus{transition:transform .25s;color:var(--brand);font-size:1.15rem;font-weight:900}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 22px 20px;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- Comment / community ---------- */
+.comments{display:grid;gap:16px;margin-top:8px}
+.comment{
+  background:var(--card);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow);
+  display:flex;gap:14px;align-items:flex-start;
+}
+.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#ff9db1,#ff4d6d);display:grid;place-items:center;color:#fff;font-weight:900;flex:none}
+.comment-body{flex:1;min-width:0}
+.comment-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:6px}
+.comment-head b{font-size:.95rem}
+.comment-head time{font-size:.76rem;color:var(--ink-3)}
+.comment p{font-size:.9rem;color:var(--ink-2)}
+.comment-actions{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:5px 12px;
+  font-size:.78rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.comment-form{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.comment-form input{
+  flex:1;min-width:200px;padding:13px 18px;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;font-family:inherit;background:var(--card);color:var(--ink);
+}
+.comment-form input:focus{outline:3px solid var(--accent);outline-offset:2px;border-color:var(--accent)}
+
+/* ---------- CTA banner ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#ff8fa3);
+  color:#fff;border-radius:26px;padding:clamp(32px,5vw,58px);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:28px;align-items:center;
+  box-shadow:0 22px 50px rgba(201,24,74,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.9);margin-top:12px;max-width:40em}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta-band .btn-primary:hover{background:#ffe3e9;transform:translateY(-2px)}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr}}
+
+/* ---------- Footer ---------- */
+footer{background:#141220;color:#cfcbdd;padding:clamp(40px,6vw,68px) 0 26px;margin-top:clamp(40px,6vw,80px)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:clamp(22px,3vw,40px)}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:14px}
+footer a{color:#cfcbdd;font-size:.88rem;display:block;padding:4px 0;transition:.2s}
+footer a:hover{color:#ff9db1}
+.foot-brand p{font-size:.88rem;color:#a9a4bd;margin-top:12px;max-width:30em}
+.foot-logo{display:flex;align-items:center;gap:10px;font-weight:900;color:#fff;font-size:1.05rem}
+.foot-bottom{
+  margin-top:clamp(28px,4vw,46px);padding-top:22px;border-top:1px solid #2a2740;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.8rem;color:#8f8aa5;
+}
+
+/* ---------- Toast & Top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#141220;color:#fff;padding:12px 24px;border-radius:999px;font-size:.88rem;font-weight:700;
+  z-index:120;transition:.28s;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:900;
+  box-shadow:0 10px 24px rgba(255,77,109,.4);opacity:0;pointer-events:none;transition:.28s;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="男生女生一起砰砰砰 首页">
+      <span class="logo-mark" aria-hidden="true">砰</span>
+      <span>男生女生一起<b>砰砰砰</b></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">关于砰砰砰</a>
+      <a href="#scenes">玩法场景</a>
+      <a href="#schedule">本周派对</a>
+      <a href="#people">城市主理人</a>
+      <a href="#feed">社区动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#join" style="padding:10px 20px;font-size:.86rem">加入我们</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">城市青年 · 潮流互动社区</span>
+        <h1 id="hero-title">男生女生一起<em>砰砰砰</em>，把周末玩成一场节奏</h1>
+        <p class="lead">男生女生一起砰砰砰，是一个为城市年轻人搭建的线下互动社区。我们相信最好的关系不是隔着屏幕点赞，而是一起在音乐节拍里碰撞、在游戏挑战里击掌。每周，砰砰砰在城市的不同角落搭起舞台，让男生女生在真实的场景中相遇、协作、破冰。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#schedule">查看本周派对</a>
+          <a class="btn btn-ghost" href="#scenes">了解玩法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128+</b><span>城市合作场地</span></div>
+          <div class="stat"><b>46,000+</b><span>累计参与人次</span></div>
+          <div class="stat"><b>4.9</b><span>活动平均评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1000&q=70" alt="男生女生在砰砰砰派对现场跟随音乐节拍一起互动欢呼" width="1000" height="800" loading="eager">
+        <div class="float-card"><span class="dot" aria-hidden="true"></span>本周 12 场派对进行中</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track">
+      <span>砰砰砰 · 音乐破冰</span><span>砰砰砰 · 双人挑战</span><span>砰砰砰 · 城市夜跑</span><span>砰砰砰 · 创意市集</span><span>砰砰砰 · 即兴舞台</span>
+      <span>砰砰砰 · 音乐破冰</span><span>砰砰砰 · 双人挑战</span><span>砰砰砰 · 城市夜跑</span><span>砰砰砰 · 创意市集</span><span>砰砰砰 · 即兴舞台</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2 id="about-title">为什么叫「男生女生一起砰砰砰」</h2>
+        <p class="lead">「砰砰砰」是心跳的拟声，也是节拍器敲下的三连音。我们希望男生女生在同一个节奏里，不必尴尬寒暄，也能自然靠近。这里的每一次砰砰砰，都是一次被设计过的相遇。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="砰砰砰音乐破冰现场灯光与人群共同营造热烈氛围" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">缘起</span>
+            <h3>从一场楼道音乐会开始</h3>
+            <p>2019 年夏天，几位年轻人在老厂房楼道里办了一场只有三十人的小演出。没有主持、没有流程，只有鼓点和笑声。散场时有人说「这才是我想要的社交」，男生女生一起砰砰砰由此有了名字。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=800&q=70" alt="年轻人在砰砰砰互动游戏中协作完成任务互相击掌" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">主张</span>
+            <h3>不做尬聊，只做共创</h3>
+            <p>我们把社交拆解成一个个小任务：一起打一段节奏、一起完成双人拼图、一起在黑暗里找到同伴。男生女生一起砰砰砰不鼓励表演式社交，更看重协作过程中自然发生的信任。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="砰砰砰城市派对舞台灯光下男生女生共同举手欢呼" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">规模</span>
+            <h3>一年 400 场，覆盖 18 城</h3>
+            <p>如今砰砰砰每年在城市里落地超过 400 场活动，从音乐现场到运动挑战，从手作市集到即兴戏剧。我们坚持小规模、高频次，让每个参与者都能被看见，而不是被淹没在人潮里。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section class="section" id="scenes" aria-labelledby="scenes-title" style="background:linear-gradient(180deg,#fff,#f3f5ff)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">玩法场景</span>
+        <h2 id="scenes-title">男生女生一起砰砰砰的六种打开方式</h2>
+        <p class="lead">不同的城市空间会长出不同的玩法。以下场景均在真实街区落地，你可以按兴趣筛选，找到最适合自己的那一场砰砰砰。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按玩法筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="music" type="button">音乐</button>
+        <button class="chip" data-filter="sport" type="button">运动</button>
+        <button class="chip" data-filter="game" type="button">游戏</button>
+        <button class="chip" data-filter="creative" type="button">创意</button>
+      </div>
+      <div class="grid-3" id="sceneGrid">
+        <article class="card scene" data-cat="music">
+          <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=70" alt="砰砰砰音乐破冰夜参与者围成圈跟随鼓点拍手" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">音乐</span>
+            <h3>节拍破冰夜</h3>
+            <p>每人领取一件打击乐器，在领鼓人的口令下共同完成一段三连音。陌生的手开始同步，砰砰砰的声音会把紧张感敲碎。</p>
+            <div class="meta"><span>时长 90 分钟</span><span>20–40 人</span></div>
+          </div>
+        </article>
+        <article class="card scene" data-cat="sport">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="男生女生在砰砰砰城市夜跑中并肩前行" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">运动</span>
+            <h3>双人夜跑砰砰砰</h3>
+            <p>两人一组配速前进，沿途设置三个节奏打卡点。跑到终点时要一起敲响铜锣，跑得慢的一组往往聊得最多。</p>
+            <div class="meta"><span>时长 70 分钟</span><span>5 公里</span></div>
+          </div>
+        </article>
+        <article class="card scene" data-cat="game">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="砰砰砰双人挑战游戏中两位参与者配合操作装置" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">游戏</span>
+            <h3>双人节奏挑战</h3>
+            <p>两人共享一块节奏屏，需要在同一毫秒按下按钮。失败三次的组会获得一次「大声自我介绍」的补偿机会。</p>
+            <div class="meta"><span>时长 60 分钟</span><span>两人一组</span></div>
+          </div>
+        </article>
+        <article class="card scene" data-cat="creative">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=70" alt="砰砰砰创意市集上年轻人一起制作手作小物" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">创意</span>
+            <h3>砰砰砰手作战场</h3>
+            <p>用废弃鼓皮做灯罩，用旧琴弦编织挂饰。男生女生一起砰砰砰把声音的残骸变成可以带回家的纪念品。</p>
+            <div class="meta"><span>时长 120 分钟</span><span>12 人小班</span></div>
+          </div>
+        </article>
+        <article class="card scene" data-cat="music">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=70" alt="砰砰砰即兴舞台上男生女生轮流上台演唱" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">音乐</span>
+            <h3>即兴三分钟舞台</h3>
+            <p>没有彩排，只有三分钟。你可以唱、可以念、可以只敲一段鼓。台下的人负责用砰砰砰的掌声接住每一次勇敢。</p>
+            <div class="meta"><span>时长 100 分钟</span><span>开放麦</span></div>
+          </div>
+        </article>
+        <article class="card scene" data-cat="game">
+          <img src="https://images.unsplash.com/photo-1529175889910-8b8c8e6b1f4f?auto=format&fit=crop&w=800&q=70" alt="砰砰砰黑暗寻伴游戏中男生女生在微光里互相寻找" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">游戏</span>
+            <h3>黑暗寻伴砰砰砰</h3>
+            <p>关灯后每人只凭一段节奏寻找搭档。当两段节拍吻合，手里的灯才会亮起。这是全场最安静也最心跳的环节。</p>
+            <div class="meta"><span>时长 45 分钟</span><span>30 人</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-hint" id="emptyHint">这个类别暂时没有排期，试试「全部」或换个玩法看看。</div>
+    </div>
+  </section>
+
+  <!-- SPLIT / EXPERIENCE -->
+  <section class="section" aria-labelledby="exp-title">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=900&q=70" alt="男生女生一起砰砰砰活动现场大家举起手机灯光形成星海" width="900" height="720" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">体验设计</span>
+        <h2 id="exp-title">每一场砰砰砰，都经过三次彩排</h2>
+        <p class="lead">我们不设置尴尬的环节，也不强迫任何人发言。所有流程都围绕「一起做一件小事」展开，让男生女生在协作里自然破冰。</p>
+        <ul class="checklist">
+          <li><span class="tick" aria-hidden="true">✓</span><span>入场即分组：用颜色手环随机配对，避免熟人扎堆，让每个人都有同桌。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span>节奏主导：全场用统一的砰砰砰节拍推进，减少语言压力，动作先行。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span>主理人陪跑：每 15 人配一名主理人，负责救场与递话筒，冷场不会超过十秒。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span>散场留白：不安排强制合影，提供自由交流区和返程拼车墙，告别可以很轻。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="section" id="schedule" aria-labelledby="sch-title" style="background:linear-gradient(180deg,#f3f5ff,#fff)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">本周派对</span>
+        <h2 id="sch-title">12 月，男生女生一起砰砰砰的城市日程</h2>
+        <p class="lead">以下是近期公开排期，名额通常提前三天约满。想参加请先加入候补，我们会在开场前 24 小时释放空位。</p>
+      </div>
+      <div class="schedule">
+        <div class="sch-item">
+          <div class="sch-time">12.05 周五 19:30</div>
+          <div><h4>节拍破冰夜 · 三里屯</h4><p>鼓点合奏 + 双人节奏挑战，适合第一次参加砰砰砰的男生女生。</p></div>
+          <span class="sch-badge">余位 8</span>
+        </div>
+        <div class="sch-item">
+          <div class="sch-time">12.06 周六 16:00</div>
+          <div><h4>手作战场 · 杨梅竹斜街</h4><p>旧鼓皮灯罩制作，两人一组，成品可带走。工具与材料由场地方提供。</p></div>
+          <span class="sch-badge">候补中</span>
+        </div>
+        <div class="sch-item">
+          <div class="sch-time">12.07 周日 20:00</div>
+          <div><h4>双人夜跑砰砰砰 · 滨江步道</h4><p>五公里配速夜跑，沿途三个节奏打卡点，终点有热饮与击掌墙。</p></div>
+          <span class="sch-badge">余位 15</span>
+        </div>
+        <div class="sch-item">
+          <div class="sch-time">12.12 周五 19:00</div>
+          <div><h4>即兴三分钟舞台 · 老码头仓库</h4><p>开放麦形式，男生女生轮流上台，台下用砰砰砰的掌声接住每一次勇敢。</p></div>
+          <span class="sch-badge">开放报名</span>
+        </div>
+        <div class="sch-item">
+          <div class="sch-time">12.13 周六 14:00</div>
+          <div><h4>黑暗寻伴砰砰砰 · 西岸艺术区</h4><p>关灯凭节奏寻找搭档，安静、克制、心跳。限额 30 人，需提前确认。</p></div>
+          <span class="sch-badge">已满</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEOPLE -->
+  <section class="section" id="people" aria-labelledby="people-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">城市主理人</span>
+        <h2 id="people-title">让砰砰砰落地的人</h2>
+        <p class="lead">他们不是主持人，而是每一场活动的「节奏守护者」。来自音乐、舞蹈、运动与设计的男生女生，把各自的专业带进砰砰砰。</p>
+      </div>
+      <div class="grid-4">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="砰砰砰主理人阿彻在音乐现场打鼓" width="600" height="600" loading="lazy">
+          <div class="person-info"><span>音乐主理人</span><h4>阿彻</h4><p>职业鼓手，负责节拍破冰夜。相信三连音比自我介绍更快让人靠近。</p></div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="砰砰砰主理人林一在派对现场引导参与者互动" width="600" height="600" loading="lazy">
+          <div class="person-info"><span>现场主理人</span><h4>林一</h4><p>即兴戏剧演员，擅长救场。她说砰砰砰的关键不是热闹，是让人安心。</p></div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=70" alt="砰砰砰主理人周野在城市夜跑活动中领跑" width="600" height="600" loading="lazy">
+          <div class="person-info"><span>运动主理人</span><h4>周野</h4><p>跑步教练，设计双人夜跑路线。他的原则是配速可以慢，话不能少。</p></div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=70" alt="砰砰砰主理人小满在手作市集指导参与者制作灯罩" width="600" height="600" loading="lazy">
+          <div class="person-info"><span>创意主理人</span><h4>小满</h4><p>产品设计师，带大家把声音的残骸做成灯。她喜欢看男生女生为一颗铆钉争论。</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEED / COMMENTS -->
+  <section class="section" id="feed" aria-labelledby="feed-title" style="background:linear-gradient(180deg,#fff,#f3f5ff)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">社区动态</span>
+        <h2 id="feed-title">参加过砰砰砰的人这样说</h2>
+        <p class="lead">以下是来自社区的真实留言节选。点赞、收藏与展开回复都可以直接操作，欢迎留下你的砰砰砰时刻。</p>
+      </div>
+      <div class="comments" id="comments">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">沐</div>
+          <div class="comment-body">
+            <div class="comment-head"><b>沐小满</b><time datetime="2026-12-02">12 月 2 日</time></div>
+            <p>第一次参加节拍破冰夜，本来很怕冷场，结果开场三分钟全场就一起砰砰砰了。和我同组的男生全程帮我数拍子，散场还一起拼车回家，很自然的认识。</p>
+            <div class="comment-actions">
+              <button class="mini-btn like" type="button"><span class="heart">♥</span> 点赞 <span class="num">128</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+              <button class="mini-btn toggle-reply" type="button">展开 2 条回复</button>
+            </div>
+            <div class="reply-box" hidden style="margin-top:12px;font-size:.86rem;color:var(--ink-3)">
+              <p>· 阿彻：谢谢你把这晚写下来，下次来打鼓。</p>
+              <p>· 林一：拼车墙就是为这种时刻准备的。</p>
+            </div>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">野</div>
+          <div class="comment-body">
+            <div class="comment-head"><b>周野的跑友</b><time datetime="2026-11-28">11 月 28 日</time></div>
+            <p>双人夜跑是我今年最喜欢的活动，没有之一。配速不重要，重要的是跑到第二个打卡点时，搭档突然说「要不我们慢一点，多聊会儿」。砰砰砰的节奏踩在脚下，很踏实。</p>
+            <div class="comment-actions">
+              <button class="mini-btn like" type="button"><span class="heart">♥</span> 点赞 <span class="num">96</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+              <button class="mini-btn toggle-reply" type="button">展开 1 条回复</button>
+            </div>
+            <div class="reply-box" hidden style="margin-top:12px;font-size:.86rem;color:var(--ink-3)">
+              <p>· 小满：慢一点才是砰砰砰的正确速度。</p>
+            </div>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div class="comment-body">
+            <div class="comment-head"><b>林间有风</b><time datetime="2026-11-20">11 月 20 日</time></div>
+            <p>手作战场做了一盏鼓皮灯，回家挂在床头。男生女生一起砰砰砰最打动我的是没有人被落下，主理人会留意角落里的那个安静的人，递上一把工具。</p>
+            <div class="comment-actions">
+              <button class="mini-btn like" type="button"><span class="heart">♥</span> 点赞 <span class="num">203</span></button>
+              <button class="mini-btn save" type="button">收藏</button>
+              <button class="mini-btn toggle-reply" type="button">展开 3 条回复</button>
+            </div>
+            <div class="reply-box" hidden style="margin-top:12px;font-size:.86rem;color:var(--ink-3)">
+              <p>· 小满：那盏灯的铆钉是全场最正的一颗。</p>
+              <p>· 阿彻：下次想听你敲一下灯罩。</p>
+              <p>· 林一：安静的人常常做得最好。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="comment-form" id="commentForm" aria-label="留下你的砰砰砰时刻">
+        <input type="text" id="commentInput" placeholder="留下你的砰砰砰时刻，最多 80 字" maxlength="80" aria-label="评论内容">
+        <button class="btn btn-primary" type="submit">发布</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-inline:auto">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于砰砰砰，你可能想知道</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">男生女生一起砰砰砰适合一个人来吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>非常适合。每场活动都有约六成参与者是独自前来，入场时会随机分组，主理人负责把落单的人带进小队。你不需要提前认识任何人，也能完整参与。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">活动需要什么基础或装备？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要任何乐器或运动基础。音乐类活动提供全部打击乐器，运动类活动提供饮用水与急救包，手作类活动提供材料与工具。你只需要穿舒适的衣服和一双能站两小时的鞋。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">砰砰砰的社交边界如何保证？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>所有活动遵循「不强迫、不追问、不越界」三原则。任何时候你都可以向主理人示意退出某个环节，我们会安排你到休息区。活动结束后，联系方式完全由双方自愿交换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何成为城市主理人？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>如果你在音乐、运动、手作或即兴表演领域有一技之长，且愿意每月投入至少两场活动，可以提交主理人申请。我们会安排一次线上沟通和一次现场带场考核，通过后进入城市主理人网络。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">下雨或临时有事可以改期吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>户外活动如遇雨天会提前 4 小时通知，可选择改期或全额退位。个人原因请在开场前 24 小时操作，名额会自动释放给候补名单；24 小时内取消将计入一次缺席记录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">下一场砰砰砰，等你来敲第一下</h2>
+          <p>加入候补名单，我们会把最近一场有空位的男生女生一起砰砰砰活动发给你。没有推销，只有排期和一句「周五见」。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <button class="btn btn-primary" id="joinBtn" type="button" style="width:100%">加入候补名单</button>
+          <button class="btn" id="shareBtn" type="button" style="width:100%;background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.5)">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="foot-logo"><span class="logo-mark" aria-hidden="true">砰</span>男生女生一起砰砰砰</div>
+        <p>城市青年潮流互动社区，用节拍连接真实的相遇。每一声砰砰砰，都是一次愿意靠近的邀请。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <a href="#about">关于砰砰砰</a>
+        <a href="#scenes">玩法场景</a>
+        <a href="#schedule">本周派对</a>
+        <a href="#people">城市主理人</a>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <a href="#feed">社区动态</a>
+        <a href="#faq">常见问题</a>
+        <a href="#join">加入候补</a>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <a href="mailto:hello@pengpengpeng.example">hello@pengpengpeng.example</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 男生女生一起砰砰砰 · 城市青年互动社区</span>
+      <span>内容为社区展示用途 · 城市派对与音乐游戏</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 场景筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var scenes = document.querySelectorAll('.scene');
+  var emptyHint = document.getElementById('emptyHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-filter');
+      var visible = 0;
+      scenes.forEach(function(card){
+        var match = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyHint.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var val = parseInt(num.textContent, 10) || 0;
+      var active = btn.classList.toggle('on');
+      num.textContent = active ? val + 1 : Math.max(0, val - 1);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏这条砰砰砰时刻' : '已取消收藏');
+    });
+  });
+
+  /* 展开回复 */
+  document.querySelectorAll('.toggle-reply').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.comment-body').querySelector('.reply-box');
+      if(!box) return;
+      var isHidden = box.hasAttribute('hidden');
+      if(isHidden){ box.removeAttribute('hidden'); } else { box.setAttribute('hidden',''); }
+      var label = btn.textContent.replace('收起','展开');
+      btn.textContent = isHidden ? label.replace('展开','收起') : label.replace('收起','展开');
+      btn.classList.toggle('on', isHidden);
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-a').style.maxHeight = null;
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 新增评论 */
+  var form = document.getElementById('commentForm');
+  var input = document.getElementById('commentInput');
+  var commentList = document.getElementById('comments');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text = input.value.trim();
+    if(!text){ showToast('先写点什么再发布吧'); input.focus(); return; }
+    var el = document.createElement('div');
+    el.className = 'comment';
+    el.innerHTML = '<div class="avatar" aria-hidden="true">我</div>' +
+      '<div class="comment-body"><div class="comment-head"><b>我</b><time datetime="2026-12-03">刚刚</time></div>' +
+      '<p></p><div class="comment-actions">' +
+      '<button class="mini-btn like" type="button"><span class="heart">♥</span> 点赞 <span class="num">0</span></button>' +
+      '<button class="mini-btn save" type="button">收藏</button></div></div>';
+    el.querySelector('p').textContent = text;
+    commentList.prepend(el);
+    input.value = '';
+    showToast('发布成功，谢谢你分享砰砰砰时刻');
+    el.querySelector('.like').addEventListener('click', function(){
+      var n = el.querySelector('.num');
+      var v = parseInt(n.textContent,10) || 0;
+      var on = this.classList.toggle('on');
+      n.textContent = on ? v + 1 : Math.max(0, v - 1);
+    });
+    el.querySelector('.save').addEventListener('click', function(){
+      var on = this.classList.toggle('on');
+      this.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏这条砰砰砰时刻' : '已取消收藏');
+    });
+  });
+
+  /* 加入候补 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('已加入 12 月候补名单，开场前 24 小时通知你');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给一起砰砰砰的朋友');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    } else {
+      showToast('分享链接：' + url);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
