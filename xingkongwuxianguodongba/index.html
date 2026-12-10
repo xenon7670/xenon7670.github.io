@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空无限果冻_星空无限果冻创意甜品_星空果冻品牌</title>
+<meta name="description" content="星空无限果冻是专注创意果冻甜品的原创品牌，以天然果汁与可食用闪粉打造星空般晶莹的口感，提供多款风味果冻、礼盒与定制服务，清凉解腻、颜值出众。">
+<meta name="keywords" content="星空无限果冻,星空果冻,创意果冻甜品,果冻礼盒,可食用闪粉果冻">
+<meta name="author" content="星空无限果冻">
+<link rel="canonical" href="https://www.xingkongjelly.example.com/">
+<meta property="og:title" content="星空无限果冻_星空无限果冻创意甜品_星空果冻品牌">
+<meta property="og:description" content="以天然果汁与可食用闪粉打造的星空无限果冻，多风味、多场景，清凉解腻又上镜。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "星空无限果冻",
+  "alternateName": "星空果冻",
+  "slogan": "把一片星空含在嘴里",
+  "description": "星空无限果冻是原创创意果冻甜品品牌，主打天然果汁与可食用闪粉结合的星空视觉果冻。",
+  "foundingDate": "2019",
+  "url": "https://www.xingkongjelly.example.com/",
+  "logo": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星空无限果冻官网",
+  "url": "https://www.xingkongjelly.example.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xingkongjelly.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#182142;
+  --ink-soft:#3b4568;
+  --night:#131a38;
+  --night-2:#1d2751;
+  --violet:#6c5ce7;
+  --violet-soft:#8f83f0;
+  --cyan:#39d0d8;
+  --gold:#f7c948;
+  --paper:#f4f6ff;
+  --line:#dee3f5;
+  --white:#ffffff;
+  --shadow:0 18px 40px -22px rgba(24,33,66,.45);
+  --radius:18px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--violet);text-decoration:none;}
+a:hover{color:#4b3fc9;}
+h1,h2,h3{line-height:1.35;color:var(--ink);}
+h1{font-size:clamp(1.7rem,4vw,2.8rem);margin:0 0 .6em;letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);margin:0 0 .7em;}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem);margin:0 0 .5em;}
+p{margin:0 0 1em;color:var(--ink-soft);}
+ul{margin:0 0 1em;padding-left:1.2em;color:var(--ink-soft);}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+.section{padding:clamp(2.6rem,6vw,4.5rem) 0;}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--violet);font-weight:700;margin-bottom:.6rem;}
+.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:62ch;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(19,26,56,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.12rem;letter-spacing:.04em;}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--cyan),var(--violet));box-shadow:0 0 12px var(--violet-soft);}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;
+  border-radius:10px;padding:.35rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav-links a{color:#d7dcf7;font-size:.92rem;padding:.42rem .7rem;border-radius:9px;transition:background .25s,color .25s;}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(143,131,240,.24);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#eef1ff;
+  background:
+    radial-gradient(900px 420px at 12% 8%,rgba(108,92,231,.55),transparent 62%),
+    radial-gradient(760px 400px at 88% 22%,rgba(57,208,216,.36),transparent 60%),
+    linear-gradient(160deg,#131a38 0%,#1c2550 58%,#151d3d 100%);
+  padding:clamp(3rem,8vw,6rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(1.6px 1.6px at 20% 30%,rgba(255,255,255,.85),transparent),
+    radial-gradient(1.4px 1.4px at 62% 18%,rgba(255,255,255,.7),transparent),
+    radial-gradient(1.8px 1.8px at 82% 62%,rgba(247,201,72,.85),transparent),
+    radial-gradient(1.3px 1.3px at 38% 78%,rgba(255,255,255,.6),transparent),
+    radial-gradient(1.5px 1.5px at 8% 66%,rgba(57,208,216,.9),transparent);
+  opacity:.9;
+}
+.hero .wrap{position:relative;z-index:2;}
+.hero h1{color:#fff;}
+.hero .lead{color:#c8d0f4;}
+.hero-tag{display:inline-block;border:1px solid rgba(143,131,240,.6);color:#cfd6ff;border-radius:999px;padding:.26rem .9rem;font-size:.82rem;letter-spacing:.12em;margin-bottom:1.1rem;}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero-figure{border-radius:26px;overflow:hidden;box-shadow:0 30px 60px -26px rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.14);}
+.hero-figure img{width:100%;object-fit:cover;aspect-ratio:4/3;}
+.hero-figure figcaption{font-size:.8rem;color:#aeb8e6;padding:.6rem .9rem;background:rgba(9,13,30,.55);}
+.hero-points{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:1.3rem 0 0;}
+.hero-points li{font-size:.85rem;color:#d3dafa;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.13);border-radius:999px;padding:.32rem .85rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.55rem;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--violet),#48b9e8);color:#fff;box-shadow:0 14px 28px -14px rgba(108,92,231,.9);}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);color:#fff;box-shadow:0 18px 34px -14px rgba(108,92,231,1);}
+.btn-ghost{background:transparent;color:#d7dcf7;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);color:#fff;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+
+/* Cards & grids */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem);}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);border-color:var(--violet-soft);box-shadow:0 26px 44px -26px rgba(24,33,66,.55);}
+.card h3{margin-bottom:.4rem;}
+.card p{margin:0;font-size:.94rem;}
+.card .num{font-size:.78rem;font-weight:800;letter-spacing:.18em;color:var(--cyan);display:block;margin-bottom:.35rem;}
+
+/* Flavor filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;transition:all .22s;
+}
+.chip:hover{border-color:var(--violet-soft);color:var(--violet);}
+.chip[aria-pressed="true"]{background:var(--night);border-color:var(--night);color:#fff;}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.product:hover{transform:translateY(-5px);box-shadow:0 28px 48px -26px rgba(24,33,66,.55);}
+.product img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.product-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.product-body h3{font-size:1.05rem;margin:0;}
+.product-body p{font-size:.9rem;margin:0;flex:1;}
+.tag{display:inline-block;font-size:.74rem;letter-spacing:.08em;color:var(--violet);background:rgba(108,92,231,.1);border-radius:999px;padding:.16rem .62rem;width:max-content;}
+.search-line{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem;}
+.search-line input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.68rem 1rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-line input[type="search"]:focus{outline:2px solid var(--violet-soft);outline-offset:1px;border-color:var(--violet-soft);}
+.result-count{font-size:.85rem;color:var(--ink-soft);}
+
+/* Story band */
+.band{background:linear-gradient(150deg,#1a2247,#243063 70%,#1b2449);color:#e8ecff;}
+.band h2{color:#fff;}
+.band p,.band li{color:#c4cdf1;}
+.band .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);box-shadow:none;}
+.band .card h3{color:#fff;}
+.band .card p{color:#c4cdf1;}
+.band .card:hover{border-color:rgba(143,131,240,.6);}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.5rem 1.5rem;}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--violet);box-shadow:0 0 0 4px rgba(108,92,231,.16);}
+.timeline time{font-weight:800;color:var(--violet);font-size:.9rem;letter-spacing:.06em;}
+.timeline p{margin:.2rem 0 0;font-size:.94rem;}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq button{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+  cursor:pointer;font-family:inherit;
+}
+.faq button:hover{background:rgba(108,92,231,.06);}
+.faq button:focus-visible{outline:2px solid var(--violet-soft);outline-offset:-2px;}
+.faq button .sign{color:var(--violet);font-weight:800;transition:transform .25s;}
+.faq[data-open="true"] button .sign{transform:rotate(45deg);}
+.faq .answer{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq .answer p{padding:0 1.15rem 1.05rem;margin:0;font-size:.94rem;}
+
+/* Interactive rows */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.mini{
+  display:inline-flex;align-items:center;gap:.42rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:999px;padding:.4rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:all .22s;font-family:inherit;
+}
+.mini:hover{border-color:var(--violet-soft);color:var(--violet);}
+.mini[aria-pressed="true"]{background:rgba(108,92,231,.12);border-color:var(--violet-soft);color:var(--violet);font-weight:700;}
+.mini.saved{background:rgba(247,201,72,.18);border-color:var(--gold);color:#8a6a00;font-weight:700;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:var(--night);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 18px 34px -16px rgba(0,0,0,.6);z-index:200;transition:transform .35s ease;max-width:calc(100% - 2rem);
+}
+.toast.show{transform:translate(-50%,0);}
+
+/* Back to top */
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.25);background:var(--night);color:#fff;font-size:1.05rem;
+  cursor:pointer;display:none;place-items:center;z-index:120;box-shadow:0 12px 26px -12px rgba(0,0,0,.6);
+}
+.top-btn.show{display:grid;}
+
+/* Footer */
+.site-footer{background:var(--night);color:#aab4dc;padding:2.6rem 0 1.6rem;border-top:1px solid rgba(255,255,255,.08);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.site-footer a{color:#c3cdf1;}
+.site-footer a:hover{color:#fff;}
+.copy{margin-top:1.6rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.1);font-size:.82rem;color:#8d98c6;text-align:center;}
+
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:var(--night-2);padding:.6rem 1rem 1rem;gap:.15rem;border-bottom:1px solid rgba(255,255,255,.1);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{display:block;padding:.62rem .8rem;}
+  .g3,.g2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  body{font-size:15.5px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="星空无限果冻 首页"><span class="dot" aria-hidden="true"></span>星空无限果冻</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#origin">品牌起源</a></li>
+        <li><a href="#flavors">风味系列</a></li>
+        <li><a href="#craft">工艺解构</a></li>
+        <li><a href="#scene">场景搭配</a></li>
+        <li><a href="#news">风味动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">创意果冻甜品 · 原创品牌</span>
+        <h1 id="hero-title">星空无限果冻，把一片星空含在嘴里</h1>
+        <p class="lead">星空无限果冻以天然果汁为基底，搭配可食用闪粉与层次分明的凝冻结构，让每一颗果冻在光线下呈现星云般的流动感。我们相信，甜品的价值不只是甜，更是一段可以被记住的清凉时刻。</p>
+        <ul class="hero-points">
+          <li>天然果汁调配</li>
+          <li>可食用闪粉</li>
+          <li>低糖轻负担</li>
+          <li>冷链直达</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#flavors">浏览风味系列</a>
+          <a class="btn btn-ghost" href="#origin">了解品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=900&q=80" alt="星空无限果冻晶莹剔透的果冻质感特写" width="900" height="675" loading="eager">
+        <figcaption>星空无限果冻 · 光线下的星云凝冻质感</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Origin -->
+  <section class="section" id="origin" aria-labelledby="origin-title">
+    <div class="wrap">
+      <span class="eyebrow">Brand Origin</span>
+      <h2 id="origin-title">一枚果冻，为什么要有星空的野心</h2>
+      <p class="lead">2019 年冬天，星空无限果冻的第一批样品在一间不足二十平方米的厨房里完成。创始人想让果冻摆脱“童年零食”的单一印象，于是把可食用闪粉、分层凝冻与天然果汁放在一起反复试验，最终做出在光下会像星云一样缓慢流动的质地。</p>
+      <div class="grid g3" style="margin-top:1.8rem;">
+        <article class="card">
+          <span class="num">01 / 视觉</span>
+          <h3>让果冻自己发光</h3>
+          <p>可食用闪粉悬浮在凝冻中层，随角度变化呈现细碎光点。星空无限果冻坚持不使用人工色素，颜色全部来自果汁与植物提取物。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 口感</span>
+          <h3>三层结构的咀嚼节奏</h3>
+          <p>外层清亮、中层绵密、底层带果肉颗粒，星空无限果冻用三段式凝冻让入口的节奏有起伏，不是一口到底的单调甜。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 态度</span>
+          <h3>低糖，但不必寡淡</h3>
+          <p>通过果汁本身的甜度与少量代糖平衡，星空无限果冻把每份糖分控制在轻盈区间，让甜品回归解腻的角色。</p>
+        </article>
+      </div>
+      <div class="grid g2" style="margin-top:1.8rem;align-items:center;">
+        <div>
+          <h3>从一颗果冻到一套完整的风味语言</h3>
+          <p>六年时间里，星空无限果冻从单一葡萄风味扩展到十二款常规风味与四季限定系列。每一款都围绕“星空”做视觉命名：银河、极光、流星、星云，风味与颜色一一对应，方便消费者在货架前快速辨认。</p>
+          <p>品牌同时与本地果园建立稳定合作，草莓、青提、白桃等原料按季节采购，缩短从采摘到入料的时间，让星空无限果冻的果香保留得更完整。</p>
+        </div>
+        <figure style="margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800&q=80" alt="星空无限果冻原料果园采摘与果汁调配场景" width="800" height="600" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flavors -->
+  <section class="section band" id="flavors" aria-labelledby="flavors-title">
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--cyan);">Flavor Series</span>
+      <h2 id="flavors-title">十二款风味，按你的心情筛选</h2>
+      <p class="lead" style="color:#c4cdf1;">用标签筛选或直接搜索风味名称，星空无限果冻的风味库会即时给出结果。</p>
+
+      <div class="search-line" style="margin-top:1.4rem;">
+        <label for="flavorSearch" style="position:absolute;left:-9999px;">搜索风味</label>
+        <input type="search" id="flavorSearch" placeholder="搜索风味，如：青提、白桃、银河…" autocomplete="off">
+        <span class="result-count" id="resultCount" aria-live="polite">共 8 款风味</span>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="风味标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="果香" aria-pressed="false">果香</button>
+        <button class="chip" data-tag="清爽" aria-pressed="false">清爽</button>
+        <button class="chip" data-tag="浓郁" aria-pressed="false">浓郁</button>
+        <button class="chip" data-tag="限定" aria-pressed="false">限定</button>
+      </div>
+
+      <div class="grid g4" id="productGrid">
+        <article class="product" data-tags="果香 清爽" data-name="银河青提果冻">
+          <img src="https://images.unsplash.com/photo-1534352956036-cd81e27dd615?w=600&q=80" alt="星空无限果冻银河青提风味果冻" width="600" height="480" loading="lazy">
+          <div class="product-body">
+            <span class="tag">银河 · 青提</span>
+            <h3>银河青提果冻</h3>
+            <p>青提汁的清甜被凝冻锁住，闪粉在浅绿色中像一条缓慢流动的星河，适合午后解腻。</p>
+            <div class="action-row">
+              <button class="mini like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">128</span></button>
+              <button class="mini save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="果香 浓郁" data-name="极光草莓果冻">
+          <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=600&q=80" alt="星空无限果冻极光草莓风味果冻" width="600" height="480" loading="lazy">
+          <div class="product-body">
+            <span class="tag">极光 · 草莓</span>
+            <h3>极光草莓果冻</h3>
+            <p>草莓果肉颗粒沉在凝冻底层，入口先酸后甜，红色层次像极光在夜空中铺开。</p>
+            <div class="action-row">
+              <button class="mini like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">241</span></button>
+              <button class="mini save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="清爽 限定" data-name="流星柠檬气泡果冻">
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=600&q=80" alt="星空无限果冻流星柠檬气泡风味果冻" width="600" height="480" loading="lazy">
+          <div class="product-body">
+            <span class="tag">流星 · 柠檬</span>
+            <h3>流星柠檬气泡果冻</h3>
+            <p>夏季限定。柠檬汁与微气泡结合，含在嘴里有细小的炸裂感，像流星划过舌尖。</p>
+            <div class="action-row">
+              <button class="mini like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">196</span></button>
+              <button class="mini save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="果香 清爽" data-name="星云白桃果冻">
+          <img src="https://images.unsplash.com/photo-1577234286642-fc512a5f8f11?w=600&q=80" alt="星空无限果冻星云白桃风味果冻" width="600" height="480" loading="lazy">
+          <div class="product-body">
+            <span class="tag">星云 · 白桃</span>
+            <h3>星云白桃果冻</h3>
+            <p>白桃香气柔和，粉白渐变层叠，是星空无限果冻礼盒中最常被选作伴手礼的一款。</p>
+            <div class="action-row">
+              <button class="mini like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">312</span></button>
+              <button class="mini save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="浓郁" data-name="深空葡萄果冻">
+          <img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=600&q=80" alt="星空无限果冻深空葡萄风味果冻" width="600" height="480" loading="lazy">
+          <div class="product-body">
+            <span class="tag">深空 · 葡萄</span>
+            <h3>深空葡萄果冻</h3>
+            <p>紫葡萄浓度偏高，甜感扎实，颜色深到接近夜空，是品牌成立初期的第一款产品。</p>
+            <div class="action-row">
+              <button class="mini like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">407</span></button>
+              <button class="mini save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="清爽 限定" data-name="月蚀青柠果冻">
+          <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?w=600&q=80" alt="星空无限果冻月蚀青柠风味果冻" width="600" height="480" loading="lazy">
+          <div class="product-body">
+            <span class="tag">月蚀 · 青柠</span>
+            <h3>月蚀青柠果冻</h3>
+            <p>青柠的苦香被压到极轻，只留下干净利落的酸度，适合搭配重口味餐食收尾。</p>
+            <div class="action-row">
+              <button class="mini like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">154</span></button>
+              <button class="mini save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="果香 浓郁" data-name="双星芒果椰椰果冻">
+          <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?w=600&q=80" alt="星空无限果冻双星芒果椰椰风味果冻" width="600" height="480" loading="lazy">
+          <div class="product-body">
+            <span class="tag">双星 · 芒果椰椰</span>
+            <h3>双星芒果椰椰果冻</h3>
+            <p>芒果与椰乳分层，上层清亮、下层绵密，两颗“星”在同一杯里各占一半。</p>
+            <div class="action-row">
+              <button class="mini like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">268</span></button>
+              <button class="mini save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="清爽 限定" data-name="星尘桂花乌龙果冻">
+          <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=600&q=80" alt="星空无限果冻星尘桂花乌龙风味果冻" width="600" height="480" loading="lazy">
+          <div class="product-body">
+            <span class="tag">星尘 · 桂花乌龙</span>
+            <h3>星尘桂花乌龙果冻</h3>
+            <p>秋季限定。乌龙茶汤打底，桂花碎如星尘落下，甜度克制，适合搭配热茶。</p>
+            <div class="action-row">
+              <button class="mini like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">183</span></button>
+              <button class="mini save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section class="section" id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <span class="eyebrow">Craft</span>
+      <h2 id="craft-title">星空无限果冻的四道工艺</h2>
+      <p class="lead">一枚果冻从果汁到成品需要经过四道关键工序，任何一步偏差都会让“星空”失去层次。以下流程为星空无限果冻的标准作业路径。</p>
+      <div class="grid g2" style="margin-top:1.8rem;">
+        <article class="card">
+          <span class="num">STEP 01</span>
+          <h3>果汁低温萃取</h3>
+          <p>果蔬原料在低温环境下压榨取汁，减少香气挥发。星空无限果冻要求果汁含量不低于标注值的百分之九十五，剩余部分由纯净水与天然胶体补足。</p>
+        </article>
+        <article class="card">
+          <span class="num">STEP 02</span>
+          <h3>分层注模与闪粉定位</h3>
+          <p>闪粉并非随意搅拌，而是在中层凝冻半固化时定点注入，让它悬浮而非沉底。这是星空无限果冻视觉质感的核心工序，需要手工与设备配合。</p>
+        </article>
+        <article class="card">
+          <span class="num">STEP 03</span>
+          <h3>恒温静置定型</h3>
+          <p>凝冻在恒定低温下静置，避免温差造成层间浑浊。定型时间按风味与杯型差异调整，星空无限果冻的质检标准会记录每一批的静置曲线。</p>
+        </article>
+        <article class="card">
+          <span class="num">STEP 04</span>
+          <h3>冷链出库与新鲜锁存</h3>
+          <p>成品全程冷链，从出库到消费者手中控制在短时间内。星空无限果冻建议开封后尽快食用，以保留闪粉与果肉的最佳状态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scene -->
+  <section class="section band" id="scene" aria-labelledby="scene-title">
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--cyan);">Occasion</span>
+      <h2 id="scene-title">星空无限果冻出现的四个时刻</h2>
+      <div class="grid g3" style="margin-top:1.6rem;">
+        <article class="card">
+          <h3>夏日午后</h3>
+          <p>空调房里的一杯冰镇星空无限果冻，比汽水多一层咀嚼感，比冰淇淋更轻负担，是办公室里最安静的降温方式。</p>
+        </article>
+        <article class="card">
+          <h3>朋友聚会</h3>
+          <p>把不同风味的星空无限果冻摆成一行，颜色从深紫到浅粉过渡，本身就是一张不需要布景的餐桌照片。</p>
+        </article>
+        <article class="card">
+          <h3>节庆伴手礼</h3>
+          <p>星空无限果冻礼盒采用可回收纸材与冷感内衬，附风味说明卡，适合作为走亲访友时不太隆重却有心意的小礼物。</p>
+        </article>
+        <article class="card">
+          <h3>深夜加班</h3>
+          <p>低糖配方让星空无限果冻在深夜也能被接受，一勺入口的凉意足以把注意力重新拉回屏幕。</p>
+        </article>
+        <article class="card">
+          <h3>亲子分享</h3>
+          <p>不含人工色素与防腐剂，家长更愿意让孩子尝试。星空无限果冻推出小杯装，方便控制单次分量。</p>
+        </article>
+        <article class="card">
+          <h3>拍照打卡</h3>
+          <p>闪粉在自然光与补光灯下表现不同，星空无限果冻被不少消费者称为“最好拍的一口甜品”。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <span class="eyebrow">Journal</span>
+      <h2 id="news-title">风味动态与品牌近况</h2>
+      <div class="grid g2" style="margin-top:1.6rem;align-items:start;">
+        <ul class="timeline">
+          <li>
+            <time datetime="2026-11-20">2026.11.20</time>
+            <p>星空无限果冻冬季限定「星尘桂花乌龙」完成第二轮风味测试，桂花碎沉降速度被调慢，视觉更接近星尘。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-08">2026.10.08</time>
+            <p>品牌与三家本地果园签署次年采购意向，青提与白桃将优先供应星空无限果冻常规线。</p>
+          </li>
+          <li>
+            <time datetime="2026-08-15">2026.08.15</time>
+            <p>星空无限果冻礼盒包装迭代至第三版，内衬改用单一材质，回收时可整片分离。</p>
+          </li>
+          <li>
+            <time datetime="2026-06-01">2026.06.01</time>
+            <p>夏季限定「流星柠檬气泡」上线两周，成为星空无限果冻官方渠道复购率最高的限定风味。</p>
+          </li>
+        </ul>
+        <div>
+          <figure style="margin:0 0 1rem;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);">
+            <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=800&q=80" alt="星空无限果冻品牌新品风味研发与品鉴现场" width="800" height="560" loading="lazy">
+          </figure>
+          <h3>一份关于“清凉”的长期研究</h3>
+          <p>星空无限果冻每年会收集消费者反馈，把风味、甜度、凝冻硬度拆成可量化的指标。2026 年的反馈显示，消费者对“果香真实度”的关注度首次超过“甜度”。这让品牌更坚定地压缩香精使用，把预算放到果汁原料上。</p>
+          <div class="action-row">
+            <button class="mini" id="copyLink">复制本页链接</button>
+            <button class="mini" id="shareTip">分享小贴士</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faq-title">关于星空无限果冻的常见问题</h2>
+      <div style="margin-top:1.4rem;">
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">星空无限果冻中的闪粉可以安全食用吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="answer"><p>可以。星空无限果冻使用的是符合食品标准的可食用闪粉，主要成分为云母与食品级着色剂，用量经过严格控制，并会在包装上标注成分。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">为什么不同批次的颜色略有差异？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="answer"><p>星空无限果冻的颜色来自果汁与植物提取物，原料随季节变化，天然色素含量会有轻微波动，因此颜色深浅存在细微差别属于正常现象。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">果冻需要冷藏保存吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="answer"><p>建议冷藏。星空无限果冻在低温下凝冻结构更稳定，闪粉悬浮状态也更好。开封后请尽快食用，避免长时间暴露在常温中。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">可以定制企业礼盒吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="answer"><p>可以。星空无限果冻支持一定数量起的企业定制，包括风味组合、外盒腰封与说明卡内容。具体排期与数量要求可通过官方渠道咨询。</p></div>
+        </div>
+        <div class="faq" data-open="false">
+          <button type="button" aria-expanded="false">低糖是否意味着没有甜味？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="answer"><p>不是。星空无限果冻通过果汁本身的甜度与少量代糖平衡，甜感柔和但不寡淡，更突出果香与凝冻口感。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>星空无限果冻</h3>
+        <p style="color:#aab4dc;font-size:.9rem;max-width:34ch;">以天然果汁与可食用闪粉打造的创意果冻甜品品牌，让一口清凉也有层次。</p>
+        <p style="color:#8d98c6;font-size:.85rem;">品牌官方站点 · 内容更新于 2026 年 12 月</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#origin">品牌起源</a></li>
+          <li><a href="#flavors">风味系列</a></li>
+          <li><a href="#craft">工艺解构</a></li>
+          <li><a href="#scene">场景搭配</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#news">风味动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 星空无限果冻 · 保留所有权利。页面中的品牌故事、风味描述与动态均为品牌展示内容。</p>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  if(navToggle && navLinks){
+    navToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '收起' : '菜单';
+    });
+    navLinks.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Flavor filter + search */
+  var grid = document.getElementById('productGrid');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.product')) : [];
+  var resultCount = document.getElementById('resultCount');
+  var searchInput = document.getElementById('flavorSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var term = searchInput ? searchInput.value.trim().toLowerCase() : '';
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var searchOk = term === '' || name.indexOf(term) !== -1 || text.indexOf(term) !== -1;
+      var visible = tagOk && searchOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(resultCount){
+      resultCount.textContent = '共 ' + shown + ' 款风味';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* Like buttons */
+  var likeBtns = Array.prototype.slice.call(document.querySelectorAll('.like-btn'));
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(pressed){
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.innerHTML = '♡ 喜欢 <span class="like-num">' + (n - 1) + '</span>';
+        showToast('已取消喜欢');
+      } else {
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML = '♥ 喜欢 <span class="like-num">' + (n + 1) + '</span>';
+        showToast('已加入喜欢');
+      }
+    });
+  });
+
+  /* Save buttons */
+  var saveBtns = Array.prototype.slice.call(document.querySelectorAll('.save-btn'));
+  saveBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏该风味');
+      }
+    });
+  });
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制，可分享给朋友'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* Share tip */
+  var shareBtn = document.getElementById('shareTip');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      showToast('分享提示：推荐搭配冰镇气泡水一起品尝');
+    });
+  }
+
+  /* FAQ accordion */
+  var faqs = Array.prototype.slice.call(document.querySelectorAll('.faq'));
+  faqs.forEach(function(faq){
+    var btn = faq.querySelector('button');
+    var answer = faq.querySelector('.answer');
+    btn.addEventListener('click', function(){
+      var open = faq.getAttribute('data-open') === 'true';
+      faqs.forEach(function(other){
+        if(other !== faq){
+          other.setAttribute('data-open','false');
+          other.querySelector('button').setAttribute('aria-expanded','false');
+          other.querySelector('.answer').style.maxHeight = '0px';
+        }
+      });
+      if(open){
+        faq.setAttribute('data-open','false');
+        btn.setAttribute('aria-expanded','false');
+        answer.style.maxHeight = '0px';
+      } else {
+        faq.setAttribute('data-open','true');
+        btn.setAttribute('aria-expanded','true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Back to top */
+  var topBtn = document.getElementById('topBtn');
+  function onScroll(){
+    if(!topBtn) return;
+    if(window.scrollY > 480){
+      topBtn.classList.add('show');
+    } else {
+      topBtn.classList.remove('show');
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive:true });
+  if(topBtn){
+    topBtn.addEventListener('click', function(){
+      window.scrollTo({ top:0, behavior:'smooth' });
+    });
+  }
+  onScroll();
+})();
+</script>
+</body>
+                </html>
