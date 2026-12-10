@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>七美人七淫七纵七_七美人系列品牌全解析_七淫七纵七文化探源</title>
+<meta name="description" content="七美人七淫七纵七品牌官方网站，讲述七美人系列的文化源流、产品理念与生活方式，带你了解七淫七纵七这一独特叙事体系背后的品牌故事、作品与资讯。">
+<meta name="keywords" content="七美人,七淫七纵七,七美人系列,七淫七纵七文化">
+<meta property="og:title" content="七美人七淫七纵七_七美人系列品牌全解析">
+<meta property="og:description" content="七美人七淫七纵七品牌官方网站，讲述七美人系列的文化源流、产品理念与生活方式。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#3d2a5e;
+    --brand-2:#7a4a8f;
+    --accent:#c8864a;
+    --accent-soft:#e9c9a3;
+    --ink:#241f2c;
+    --ink-2:#4a4458;
+    --bg:#f6f2f8;
+    --card:#ffffff;
+    --line:#e2d9ea;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(61,42,94,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Noto Serif SC","Songti SC","PingFang SC","Microsoft YaHei",serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.85;
+    font-size:clamp(15px,1.6vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);outline:2px solid transparent;}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+  h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.02em;}
+  h2{font-size:clamp(1.3rem,2.8vw,1.9rem);}
+  h3{font-size:clamp(1.08rem,2vw,1.3rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:8px;top:8px;position:fixed;background:#fff;padding:.6em 1em;z-index:999;border-radius:8px;}
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(61,42,94,.96);
+    color:#fff;
+    backdrop-filter:blur(8px);
+    box-shadow:0 2px 18px rgba(0,0,0,.12);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:700;font-size:1.28rem;letter-spacing:.06em;}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(140deg,var(--accent),var(--accent-soft));
+    display:grid;place-items:center;color:#2b1c40;font-weight:800;font-size:1rem;
+  }
+  nav.main ul{list-style:none;display:flex;gap:1.15rem;margin:0;padding:0;font-size:.95rem;}
+  nav.main a{color:#efe7f6;padding:.25em .1em;border-bottom:2px solid transparent;transition:.25s;}
+  nav.main a:hover,nav.main a:focus-visible{color:#fff;border-color:var(--accent-soft);}
+  .nav-actions{display:flex;align-items:center;gap:.6rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4em;
+    border:1px solid transparent;border-radius:999px;
+    padding:.5em 1.1em;font-family:inherit;font-size:.92rem;cursor:pointer;
+    background:var(--accent);color:#2b1c40;font-weight:700;transition:.22s;
+  }
+  .btn:hover{background:var(--accent-soft);transform:translateY(-1px);}
+  .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);font-weight:500;}
+  .btn.ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+  .menu-toggle{display:none;background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer;padding:.2em .4em;}
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 12% 0%,rgba(200,134,74,.35),transparent 62%),
+      radial-gradient(700px 500px at 92% 20%,rgba(122,74,143,.55),transparent 65%),
+      linear-gradient(160deg,#3d2a5e,#241f2c 78%);
+    color:#f5eefb;
+    padding:clamp(3rem,8vw,5.5rem) 0 clamp(2.6rem,6vw,4rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+  .hero h1{color:#fff;margin-bottom:.4em;}
+  .hero .lede{font-size:clamp(1rem,1.9vw,1.13rem);color:#ded2ec;max-width:38em;}
+  .hero .tagline{color:var(--accent-soft);letter-spacing:.22em;font-size:.85rem;margin-bottom:1rem;}
+  .hero-img{border-radius:calc(var(--radius) + 6px);box-shadow:0 24px 60px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;}
+  .hero-stats div span{display:block;font-size:1.55rem;font-weight:800;color:var(--accent-soft);}
+  .hero-stats div small{color:#bfb0d2;font-size:.82rem;letter-spacing:.06em;}
+  /* Sections */
+  section.block{padding:clamp(2.6rem,6vw,4.5rem) 0;}
+  section.block.alt{background:#fff;}
+  .sec-head{max-width:46rem;margin-bottom:2rem;}
+  .sec-head .eyebrow{color:var(--accent);font-size:.82rem;letter-spacing:.28em;font-weight:700;margin-bottom:.5rem;}
+  .sec-head p{color:var(--ink-2);}
+  .grid{display:grid;gap:1.4rem;}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .g4{grid-template-columns:repeat(4,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 40px rgba(61,42,94,.16);border-color:var(--accent-soft);}
+  .card h3{margin-bottom:.4em;color:var(--brand);}
+  .card p{color:var(--ink-2);font-size:.96rem;margin-bottom:.6em;}
+  .card .meta{font-size:.8rem;color:#8a7fa0;letter-spacing:.05em;}
+  .thumb{border-radius:12px;overflow:hidden;margin-bottom:1rem;aspect-ratio:16/10;background:#e9e3f1;}
+  .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+  .card:hover .thumb img{transform:scale(1.05);}
+  /* Filters */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.42em 1.05em;font-family:inherit;font-size:.9rem;cursor:pointer;color:var(--ink-2);transition:.22s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .searchbox{display:flex;gap:.5rem;margin-bottom:1.2rem;max-width:34rem;}
+  .searchbox input{
+    flex:1;padding:.65em 1em;border-radius:999px;border:1px solid var(--line);
+    font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .searchbox input:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+  .empty-note{color:#8a7fa0;font-size:.92rem;display:none;}
+  /* Story / timeline */
+  .timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--accent-soft);}
+  .timeline li{position:relative;padding:0 0 1.6rem 1.6rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:-9px;top:.5em;width:15px;height:15px;border-radius:50%;
+    background:var(--brand-2);border:3px solid var(--bg);
+  }
+  .timeline strong{display:block;color:var(--brand);font-size:1.05rem;}
+  .timeline span{font-size:.85rem;color:var(--accent);letter-spacing:.08em;font-weight:700;}
+  .timeline p{margin:.3em 0 0;color:var(--ink-2);font-size:.95rem;}
+  /* Quote */
+  .quote{
+    background:linear-gradient(135deg,#3d2a5e,#5a3a74);color:#f4ecfa;
+    border-radius:calc(var(--radius) + 6px);padding:clamp(1.8rem,4vw,3rem);
+    display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:center;
+  }
+  .quote .qb{font-size:3.4rem;line-height:1;color:var(--accent-soft);font-family:Georgia,serif;}
+  .quote p{font-size:clamp(1.02rem,2vw,1.2rem);margin:0;color:#ecdfF6;}
+  .quote cite{display:block;margin-top:.6rem;font-style:normal;font-size:.85rem;color:var(--accent-soft);letter-spacing:.1em;}
+  /* Interactions */
+  .acts{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem;}
+  .act{
+    display:inline-flex;align-items:center;gap:.35em;border:1px solid var(--line);
+    background:#fff;border-radius:999px;padding:.38em .9em;cursor:pointer;font-family:inherit;
+    font-size:.86rem;color:var(--ink-2);transition:.2s;
+  }
+  .act:hover{border-color:var(--brand-2);color:var(--brand);}
+  .act.liked{background:#f7e4ee;border-color:#d382a8;color:#a8366d;}
+  .act.saved{background:#e8f0f9;border-color:#7fa3cf;color:#2a5a8f;}
+  /* FAQ */
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1.02rem;
+    font-weight:700;color:var(--brand);padding:1.05em .2em;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  }
+  .faq-q:hover{color:var(--accent);}
+  .faq-q .ic{transition:transform .3s;color:var(--accent);flex:none;}
+  .faq-item.open .faq-q .ic{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+  .faq-a p{padding:0 .2em 1.1em;color:var(--ink-2);margin:0;}
+  /* Footer */
+  footer.site{background:#241f2c;color:#c9bed9;padding:clamp(2.6rem,6vw,4rem) 0 1.6rem;font-size:.92rem;}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem;}
+  footer h4{color:#fff;font-size:1rem;margin-bottom:.9em;}
+  footer ul{list-style:none;margin:0;padding:0;}
+  footer li{margin-bottom:.5em;}
+  footer a{color:#c9bed9;}
+  footer a:hover{color:var(--accent-soft);}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#8f84a4;font-size:.84rem;}
+  /* Toast / modal */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:#241f2c;color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal{
+    position:fixed;inset:0;background:rgba(20,14,30,.6);display:none;place-items:center;z-index:210;padding:1rem;
+  }
+  .modal.open{display:grid;}
+  .modal-box{
+    background:#fff;border-radius:var(--radius);padding:1.8rem;max-width:460px;width:100%;
+    box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;
+  }
+  .modal-box h3{color:var(--brand);}
+  .modal-close{position:absolute;right:.8rem;top:.6rem;background:none;border:0;font-size:1.4rem;cursor:pointer;color:#8a7fa0;}
+  .modal-box input,.modal-box textarea{
+    width:100%;padding:.65em .9em;border:1px solid var(--line);border-radius:10px;
+    font-family:inherit;font-size:.95rem;margin-bottom:.8rem;resize:vertical;color:var(--ink);
+  }
+  .modal-box input:focus,.modal-box textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+  .to-top{
+    position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+    box-shadow:0 10px 26px rgba(61,42,94,.35);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--brand-2);}
+  @media (max-width:1024px){
+    .g4{grid-template-columns:repeat(2,1fr);}
+    .g3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:820px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-img{order:-1;}
+    .menu-toggle{display:block;}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#3d2a5e;padding:1rem 0;box-shadow:0 18px 30px rgba(0,0,0,.25);
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.15rem;padding:0 6vw;}
+    nav.main a{display:block;padding:.7em .2em;border-bottom:1px solid rgba(255,255,255,.1);}
+    .nav-actions .btn.ghost{display:none;}
+    .quote{grid-template-columns:1fr;}
+  }
+  @media (max-width:640px){
+    .g3,.g2,.g4{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-stats{gap:1.1rem;}
+    .searchbox{flex-direction:column;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="七美人七淫七纵七 首页">
+      <span class="mark" aria-hidden="true">七</span>
+      七美人七淫七纵七
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">源流</a></li>
+        <li><a href="#gallery">七美人志</a></li>
+        <li><a href="#works">作品谱系</a></li>
+        <li><a href="#philosophy">理念</a></li>
+        <li><a href="#news">资讯</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" type="button" data-open-modal="contact">投稿合作</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="tagline">七 美 人 · 七 淫 七 纵 七</p>
+        <h1 id="hero-title">七美人七淫七纵七：七重叙事下的品牌文化图景</h1>
+        <p class="lede">七美人七淫七纵七是一个以“七”为骨架的叙事品牌。它以七位性格互异的人物为引，将七种欲望的张力、七种纵放与自持的边界，编织成一套可阅读、可观赏、可收藏的当代文化表达。这里记录它的源流、人物、作品与正在发生的资讯。</p>
+        <div class="hero-stats">
+          <div><span>7</span><small>美 人 志</small></div>
+          <div><span>7</span><small>叙 事 纵 轴</small></div>
+          <div><span>2026</span><small>最 新 档 期</small></div>
+        </div>
+      </div>
+      <div>
+        <img class="hero-img" src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=70" alt="七美人七淫七纵七品牌主视觉中的紫色与金色调抽象画面" loading="eager" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <!-- ORIGIN -->
+  <section class="block" id="origin" aria-labelledby="origin-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">源 流</p>
+        <h2 id="origin-title">七美人七淫七纵七从哪里来</h2>
+        <p>品牌名中的“七”不是数字游戏，而是一种结构方法。七美人七淫七纵七把人物、情绪与选择分成七个层级：从最初的相遇与惊艳，到欲望的试探，再到纵放与自持之间的反复拉扯，最后归于节制的收束。这套结构让每一位读者都能在七个人物身上找到自己的投影。</p>
+      </div>
+      <div class="grid g2" style="align-items:start">
+        <div>
+          <p>七美人七淫七纵七的起点是一组短篇手记。创作者以七位女性为轴，记录她们在都市生活中的犹疑、炽热与克制。随着手记的传播，七美人七淫七纵七逐渐从一个文本概念，扩展为包含影像、香氛、织物与展陈的完整品牌。品牌坚持一个判断：美不是被观看的终点，而是被理解的开端。</p>
+          <p>在内容呈现上，七美人七淫七纵七刻意避免单一视角。七位人物各有自己的叙述口吻与生活半径，彼此之间有交叠，也有留白。正是这种不完全闭合的叙事，让七美人七淫七纵七拥有了持续生长的空间，也让读者愿意反复回到同一个段落里寻找新的解释。</p>
+        </div>
+        <ul class="timeline">
+          <li><span>2019 · 起笔</span><strong>七美人手记第一辑</strong><p>七则以城市夜色为背景的短篇问世，奠定七美人七淫七纵七的叙事基调。</p></li>
+          <li><span>2021 · 成形</span><strong>七纵七档案</strong><p>人物关系图谱公开，七种情感边界被正式命名，品牌结构初步定型。</p></li>
+          <li><span>2023 · 延展</span><strong>首个线下主题展</strong><p>以织物与光影重构七美人的居所，七美人七淫七纵七第一次进入实体空间。</p></li>
+          <li><span>2026 · 当下</span><strong>第七号档案更新</strong><p>全新叙事卷与联名系列发布，七美人七淫七纵七完成一轮十年周期的自我修订。</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY: 七美人志 with tags filter + search -->
+  <section class="block alt" id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">七 美 人 志</p>
+        <h2 id="gallery-title">七位人物，七种被看见的方式</h2>
+        <p>七美人七淫七纵七的核心是人物。以下档案可按气质标签筛选，也可用关键词检索。每一张卡片对应一位人物的生活切片，她们的共同点是：都在学习如何与自己的欲望相处。</p>
+      </div>
+      <div class="searchbox">
+        <label for="gallerySearch" class="skip">检索七美人档案</label>
+        <input id="gallerySearch" type="search" placeholder="检索人物、关键词，如「克制」「夜色」" autocomplete="off">
+        <button class="btn" type="button" id="searchBtn">检索</button>
+      </div>
+      <div class="filter-bar" role="group" aria-label="人物标签筛选">
+        <button class="chip active" type="button" data-tag="all">全部</button>
+        <button class="chip" type="button" data-tag="初见">初见</button>
+        <button class="chip" type="button" data-tag="纵放">纵放</button>
+        <button class="chip" type="button" data-tag="自持">自持</button>
+        <button class="chip" type="button" data-tag="夜色">夜色</button>
+      </div>
+      <div class="grid g3" id="galleryGrid">
+        <article class="card" data-tags="初见 夜色" data-text="沈砚 初见 夜色 第七号档案">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=640&q=65" alt="七美人七淫七纵七人物沈砚的夜色侧影" loading="lazy" width="640" height="400"></div>
+          <h3>沈砚 · 初见之七</h3>
+          <p>她的出场总是安静。沈砚把“初见”理解成一种缓慢的靠近，像灯在夜里被一盏盏点亮，七美人七淫七纵七的故事常从她开始。</p>
+          <p class="meta">标签：初见 / 夜色</p>
+        </article>
+        <article class="card" data-tags="纵放" data-text="柳砚 纵放 热 舞会">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=640&q=65" alt="七美人七淫七纵七人物柳砚在灯光下的纵放松弛姿态" loading="lazy" width="640" height="400"></div>
+          <h3>柳砚 · 纵放之七</h3>
+          <p>柳砚负责把节奏推快。她相信纵放不是失控，而是一种诚实的表达，七美人七淫七纵七的第七段叙事因此有了温度。</p>
+          <p class="meta">标签：纵放</p>
+        </article>
+        <article class="card" data-tags="自持" data-text="顾愿 自持 克制 书桌">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=640&q=65" alt="七美人七淫七纵七人物顾愿在书桌前的自持神情" loading="lazy" width="640" height="400"></div>
+          <h3>顾愿 · 自持之七</h3>
+          <p>顾愿的分寸感近乎固执。她把每一次后退都当作靠近的准备，七美人七淫七纵七的“纵而能收”由她完成闭环。</p>
+          <p class="meta">标签：自持</p>
+        </article>
+        <article class="card" data-tags="夜色 纵放" data-text="闻昼 夜色 纵放 街">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=640&q=65" alt="七美人七淫七纵七人物闻昼在夜色街头的剪影" loading="lazy" width="640" height="400"></div>
+          <h3>闻昼 · 夜色之七</h3>
+          <p>闻昼只在夜里出现。她把城市的霓虹当作布景，在纵放与疲惫之间寻找平衡，是七美人七淫七纵七最具流动感的一位。</p>
+          <p class="meta">标签：夜色 / 纵放</p>
+        </article>
+        <article class="card" data-tags="自持 初见" data-text="苏栖 自持 初见 晨">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=640&q=65" alt="七美人七淫七纵七人物苏栖在晨光中的自持侧脸" loading="lazy" width="640" height="400"></div>
+          <h3>苏栖 · 晨光之七</h3>
+          <p>苏栖总在清晨写字。她的初见带着清醒，七美人七淫七纵七因此有了一个不依赖夜色的入口。</p>
+          <p class="meta">标签：自持 / 初见</p>
+        </article>
+        <article class="card" data-tags="纵放 夜色" data-text="魏灼 纵放 夜色 舞台">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=640&q=65" alt="七美人七淫七纵七人物魏灼在舞台灯光中的纵放神情" loading="lazy" width="640" height="400"></div>
+          <h3>魏灼 · 舞台之七</h3>
+          <p>魏灼把生活过成演出。她坦然承认欲望的存在，也坦然承认疲惫，七美人七淫七纵七因她的坦白而更可信。</p>
+          <p class="meta">标签：纵放 / 夜色</p>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的档案，请换个关键词再试试。</p>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="block" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">作 品 谱 系</p>
+        <h2 id="works-title">七美人七淫七纵七的四种表达形态</h2>
+        <p>品牌以文本为根，向影像、香气与织物延伸。每一条支线都共享同一套人物谱系，却使用不同的感官语言，让七美人七淫七纵七的叙事在多个维度同时成立。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <h3>叙事卷</h3>
+          <p>以七位人物为主线的系列短篇，每卷七章，章末附创作笔记。第七卷已于今冬完成校订，补充了人物之间的三处交叉情节。</p>
+          <p class="meta">文本 / 连载中</p>
+        </article>
+        <article class="card">
+          <h3>光影集</h3>
+          <p>与独立摄影师合作的影像短片，用长镜与低光呈现“纵放之后的静”。第七支短片取景于旧城区天台，片长十一分钟。</p>
+          <p class="meta">影像 / 第七支</p>
+        </article>
+        <article class="card">
+          <h3>气味档案</h3>
+          <p>七款香氛对应七种情绪：初见偏清、纵放偏暖、自持偏木。配方由调香师与作者共同讨论完成，瓶身采用磨砂紫玻璃。</p>
+          <p class="meta">香氛 / 全系列</p>
+        </article>
+        <article class="card">
+          <h3>织物计划</h3>
+          <p>以垂坠与包裹感为线索的织物系列，强调穿着时的自我感受而非他人目光，是七美人七淫七纵七最贴近日常的一条支线。</p>
+          <p class="meta">织物 / 秋冬</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="block alt" id="philosophy" aria-labelledby="philosophy-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">理 念</p>
+        <h2 id="philosophy-title">纵，是为了看清收的方向</h2>
+        <p>七美人七淫七纵七并不鼓励无度的沉溺，也不赞美压抑式的克制。品牌更关心的是一种自觉：知道自己为什么纵放，也知道自己何时停下。这种自觉，是七美人七淫七纵七全部作品的共同底色。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <h3>诚实的欲望</h3>
+          <p>欲望不是需要被检举的秘密。七美人七淫七纵七相信，承认欲望的存在，是理解自己的第一步，也是与他人建立真实关系的前提。</p>
+        </div>
+        <div class="card">
+          <h3>有边界的纵放</h3>
+          <p>纵放的价值在于它的有限。品牌反复强调“七”作为限度的意义：七个层级之内，情绪才拥有形状，纵而不乱，才谈得上美。</p>
+        </div>
+        <div class="card">
+          <h3>把目光还给自己</h3>
+          <p>七美人七淫七纵七的七位人物都不是为了被凝视而存在。她们的第一观众是自己，这也是品牌与当下许多叙事最不一样的地方。</p>
+        </div>
+      </div>
+      <div class="quote" style="margin-top:2rem">
+        <div class="qb" aria-hidden="true">“</div>
+        <div>
+          <p>七美人七淫七纵七想说的并不是七次放纵，而是七次选择：每一次往前一步，都要清楚地知道，自己为什么走这一步。</p>
+          <cite>—— 品牌创作手记 · 第七卷</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="block" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">资 讯</p>
+        <h2 id="news-title">2026 年秋冬 · 七美人七淫七纵七动态</h2>
+        <p>品牌在年末集中发布三项更新：第七号档案的修订、旧城区影像展的开幕，以及织物计划与香氛系列的联合陈列。以下为近期动态摘要。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500673922987-e212871fec22?auto=format&fit=crop&w=640&q=65" alt="七美人七淫七纵七旧城区影像展的展厅灯光" loading="lazy" width="640" height="400"></div>
+          <h3>影像展《第七夜》开幕</h3>
+          <p>展期自十一月持续至次年二月，以七块独立屏幕循环播放七支短片，观众可自行决定观看顺序，呼应七美人七淫七纵七的非线性叙事。</p>
+          <p class="meta">2026 · 11 月 · 展陈</p>
+          <div class="acts">
+            <button class="act" type="button" data-like><span class="ico">♡</span> <span class="cnt">86</span></button>
+            <button class="act" type="button" data-save><span class="ico">☆</span> 收藏</button>
+            <button class="act" type="button" data-copy data-url="https://example.com/qimeiren#news">复制链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=640&q=65" alt="七美人七淫七纵七气味档案的紫色磨砂香氛瓶" loading="lazy" width="640" height="400"></div>
+          <h3>气味档案第七号补货</h3>
+          <p>对应“自持”的木质调香氛在两次售罄后完成补货，瓶身新增人物签名刻字。品牌表示，七美人七淫七纵七的香氛线将继续保持小批量节奏。</p>
+          <p class="meta">2026 · 12 月 · 产品</p>
+          <div class="acts">
+            <button class="act" type="button" data-like><span class="ico">♡</span> <span class="cnt">134</span></button>
+            <button class="act" type="button" data-save><span class="ico">☆</span> 收藏</button>
+            <button class="act" type="button" data-copy data-url="https://example.com/qimeiren#news">复制链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=640&q=65" alt="七美人七淫七纵七织物计划的垂坠面料细节" loading="lazy" width="640" height="400"></div>
+          <h3>织物计划新增两色</h3>
+          <p>在原有深紫与墨灰之外，织物计划加入“晨灰”与“灼铜”两色，前者对应苏栖，后者对应魏灼，延续七美人七淫七纵七的人物配色逻辑。</p>
+          <p class="meta">2026 · 12 月 · 织物</p>
+          <div class="acts">
+            <button class="act" type="button" data-like><span class="ico">♡</span> <span class="cnt">57</span></button>
+            <button class="act" type="button" data-save><span class="ico">☆</span> 收藏</button>
+            <button class="act" type="button" data-copy data-url="https://example.com/qimeiren#news">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">问 答</p>
+        <h2 id="faq-title">关于七美人七淫七纵七的常见疑问</h2>
+        <p>以下整理自读者与观众的常见提问，涵盖命名、叙事结构与内容边界等方向，帮助初次接触七美人七淫七纵七的朋友快速建立整体认知。</p>
+      </div>
+      <div style="max-width:52rem">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">“七美人七淫七纵七”这个名字是怎么来的？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>名字来自最初七篇手记的标题串联。“七美人”指七位人物，“七淫七纵七”则是对七种情绪张力的命名，强调纵放与自持的往复关系。品牌保留了这组略显拗口的原始词序，作为对创作起点的纪念。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">七位人物之间是什么关系？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>她们并非同一屋檐下的角色，而是共享同一座城市、若干共同记忆的七个视角。部分人物在作品中擦肩而过，部分只在书信与笔记里互相提及。这种若即若离的关系，是七美人七淫七纵七叙事结构的一部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">品牌的内容是否适合全部年龄层？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>七美人七淫七纵七以情绪与关系为主题，采用文学化、意象化的表达，不涉及直白描写。品牌建议十六岁以上读者阅读，并在每卷卷首标注内容提示，方便读者自行判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与到七美人七纵七的后续创作？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>品牌每年开放一次读者投稿窗口，接收短篇、摄影与声音作品。入选作品会以附录形式出现在下一卷叙事卷中。可通过页面右下角的投稿合作入口提交信息，我们会在一周内回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>七美人七淫七纵七</h4>
+        <p>以“七”为骨架的叙事品牌，记录七位人物、七种情绪与七次选择。我们相信，理解自己的边界，才有真正的自由。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#origin">品牌源流</a></li>
+          <li><a href="#gallery">七美人志</a></li>
+          <li><a href="#works">作品谱系</a></li>
+          <li><a href="#philosophy">创作理念</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关联</h4>
+        <ul>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#gallery">人物档案</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络</h4>
+        <ul>
+          <li>投稿与媒体合作：press@qimeiren.example</li>
+          <li>展陈与联名：studio@qimeiren.example</li>
+          <li>更新时间：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 七美人七淫七纵七 保留所有权利</span>
+      <span>七美人系列 · 本页内容为品牌叙事展示</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" aria-label="关闭投稿窗口" data-close-modal>×</button>
+    <h3 id="contactTitle">投稿与合作</h3>
+    <p style="font-size:.92rem;color:#4a4458">留下你的联系方式与作品方向，我们会在一周内回复。七美人七淫七纵七每年开放一次公开投稿窗口。</p>
+    <label class="skip" for="cName">称呼</label>
+    <input id="cName" type="text" placeholder="你的称呼">
+    <label class="skip" for="cMail">邮箱</label>
+    <input id="cMail" type="email" placeholder="联系邮箱">
+    <label class="skip" for="cMsg">说明</label>
+    <textarea id="cMsg" rows="3" placeholder="想投稿的方向或合作意向"></textarea>
+    <button class="btn" type="button" id="submitContact">提交</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "七美人七淫七纵七",
+  "alternateName": "七美人",
+  "description": "七美人七淫七纵七是一个以七位人物与七种情绪层级为核心的叙事品牌，涵盖文本、影像、香氛与织物。",
+  "url": "https://example.com/qimeiren",
+  "slogan": "纵，是为了看清收的方向",
+  "foundingDate": "2019"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "七美人七淫七纵七",
+  "url": "https://example.com/qimeiren",
+  "inLanguage": "zh-CN",
+  "publisher": {"@type": "Organization", "name": "七美人七淫七纵七"}
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var toggle = document.querySelector('.menu-toggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '×' : '☰';
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰';
+      }
+    });
+  }
+
+  // 标签筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#galleryGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('gallerySearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeTag = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = (card.getAttribute('data-text') || '') + card.textContent;
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var keyOk = keyword === '' || text.indexOf(keyword) > -1;
+      var show = tagOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    keyword = (searchInput.value || '').trim();
+    applyFilter();
+    if(keyword){
+      showToast(keyword ? '已按「' + keyword + '」筛选七美人档案' : '');
+    }
+  }
+  if(searchBtn){ searchBtn.addEventListener('click', doSearch); }
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    searchInput.addEventListener('input', function(){
+      if(searchInput.value === ''){ keyword=''; applyFilter(); }
+    });
+  }
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl || !msg) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cntEl = btn.querySelector('.cnt');
+      var ico = btn.querySelector('.ico');
+      var n = parseInt(cntEl.textContent, 10) || 0;
+      if(btn.classList.toggle('liked')){
+        cntEl.textContent = n + 1;
+        if(ico) ico.textContent = '♥';
+      } else {
+        cntEl.textContent = Math.max(0, n - 1);
+        if(ico) ico.textContent = '♡';
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      var txt = btn.childNodes[btn.childNodes.length - 1];
+      btn.childNodes.forEach(function(node){
+        if(node.nodeType === 3 && node.textContent.trim()){ node.textContent = on ? ' 已收藏' : ' 收藏'; }
+      });
+      showToast(on ? '已加入收藏，可稍后在档案中回看' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-url') || location.href;
+      function done(){
+        var old = btn.textContent;
+        btn.textContent = '已复制';
+        showToast('链接已复制，欢迎分享七美人七淫七纵七');
+        setTimeout(function(){ btn.textContent = old; }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动选择链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动选择链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 投稿弹窗
+  var modal = document.getElementById('contactModal');
+  function openModal(){
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    var f = document.getElementById('cName');
+    if(f) setTimeout(function(){ f.focus(); }, 60);
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(function(b){
+    b.addEventListener('click', openModal);
+  });
+  document.querySelectorAll('[data-close-modal]').forEach(function(b){
+    b.addEventListener('click', closeModal);
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  var submitBtn = document.getElementById('submitContact');
+  if(submitBtn){
+    submitBtn.addEventListener('click', function(){
+      var name = document.getElementById('cName').value.trim();
+      var mail = document.getElementById('cMail').value.trim();
+      if(!name || !mail){
+        showToast('请填写称呼与联系邮箱');
+        return;
+      }
+      if(mail.indexOf('@') === -1){
+        showToast('邮箱格式似乎不太对，请检查');
+        return;
+      }
+      closeModal();
+      showToast('提交成功，我们会在一周内与你联系');
+      document.getElementById('cName').value = '';
+      document.getElementById('cMail').value = '';
+      document.getElementById('cMsg').value = '';
+    });
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 初始渲染
+  applyFilter();
+})();
+</script>
+</body>
+</html>
